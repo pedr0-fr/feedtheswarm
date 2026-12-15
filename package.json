@@ -1,0 +1,31 @@
+{
+  "name": "feedtheswarm",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch src/server.ts",
+    "start": "node --env-file-if-exists=.env src/server.ts",
+    "admin": "node --env-file-if-exists=.env src/cli.ts",
+    "dummy": "node scripts/dummy.ts",
+    "demo": "node scripts/demo.ts && PORT=3001 DB_PATH=data/demo.db node src/server.ts",
+    "test": "node --test test/*.test.ts",
+    "check": "tsc"
+  },
+  "dependencies": {
+    "@getalby/sdk": "^9.0.0",
+    "@hono/node-server": "^2.1.12",
+    "hono": "^5.0.3",
+    "light-bolt11-decoder": "^3.2.0",
+    "nostr-tools": "^2.26.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@scure/base": "^2.5.1",
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "typescript": "^7.0.2"
+  }
+}

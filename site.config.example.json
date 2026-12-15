@@ -1,0 +1,19 @@
+{
+  "cutPercent": 2,
+  "minDonationSats": 5000,
+  "maxDonationSats": 1000000,
+  "minOnchainSats": 50000,
+  "minDays": 1,
+  "maxDays": 90,
+  "minRunners": 5,
+  "minPercent": 1,
+  "maxPercent": 90,
+  "minWithdrawalSats": 100,
+  "withdrawalCooldownMinutes": 60,
+  "snapshotMinutes": 60,
+  "trailingHours": 72,
+  "excluded": [],
+  "admin": { "github": "your-github-handle", "githubId": "your numeric id, from https://api.github.com/users/your-github-handle" },
+  "dashboardPassword": "",
+  "founderX": ""
+}
